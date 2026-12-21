@@ -8,6 +8,38 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
+    .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111827;
+    padding: 18px 35px;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #38bdf8;
+}
 :root{--ink:#15163a;--indigo:#4338ca;--rose:#e8517a;--mint:#12b5a0;--paper:#f6f7fb;--line:#dcdff0;--muted:#55587a}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -76,7 +108,19 @@ footer a{color:#fff}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:36px}}
 </style>
 </head>
-<body>
+<body><nav class="navbar">
+    <div class="logo">My Portfolio</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="E-commerce.html">E-Commerce</a></li>
+        <li><a href="movie.html">Movie Website</a></li>
+        <li><a href="tech.html">TechFest</a></li>
+        <li><a href="git.html">Git Project</a></li>
+        <li><a href="index2.html">My Website</a></li>
+    </ul>
+</nav>
 
 <nav><div class="wrap">
   <a class="logo" href="#top">Mannat Bhatia</a>
